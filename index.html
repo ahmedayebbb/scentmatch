@@ -28,6 +28,129 @@
 @media(max-width:960px){.hero-grid,.story-grid,.quiz-grid,.personal-grid,.eco-grid{grid-template-columns:1fr;gap:38px}.hero-visual{max-width:620px;margin:0 auto;width:100%;min-height:440px}.hero-visual img{height:440px}.hero-copy{max-width:720px}.products-grid{grid-template-columns:repeat(2,1fr)}.promise-grid{grid-template-columns:repeat(2,1fr)}.story-image{height:420px}.quiz-image{height:360px}.personal-grid{gap:28px}.eco-image{height:380px}.faq-grid{grid-template-columns:1fr;gap:30px}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}}
 @media(max-width:700px){.container{width:min(100% - 32px,1160px)}.section{padding:70px 0}.nav{height:66px}.hamb{display:block}.navlinks{display:none;position:fixed;inset:66px 0 auto;background:var(--bg);padding:22px 24px 28px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:18px}.navlinks.open{display:flex}.navlinks .btn{width:100%}.hero{padding:42px 0 56px}.hero-grid{gap:30px}.hero-visual,.hero-visual img{height:390px;min-height:390px}.float-note{left:8px;top:12px}.hero-label{left:12px;right:12px;bottom:12px;padding:13px}.micro-trust{gap:12px}.promise-grid{gap:15px;padding:20px 0}.promise-item{align-items:flex-start;gap:9px}.promise-icon{width:34px;height:34px}.promise-item small{font-size:.78rem}.story-image{height:350px;border-radius:5px 90px 5px 5px}.quiz-image{height:300px}.products-grid{gap:12px}.product-image{height:230px}.product-body{padding:14px}.product-body h3{font-size:1.25rem}.product-body .notes{font-size:.78rem}.product-price{align-items:flex-start;gap:8px;flex-direction:column}.product-price .btn{width:100%}.personal{padding:70px 0}.engrave-card{min-height:270px;padding:24px}.eco-image{height:310px}.review-grid{grid-template-columns:1fr}.newsletter{padding:60px 0}.newsletter-form{flex-direction:column}.newsletter-form button{width:100%}.footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}.answers{grid-template-columns:1fr}.answer{min-height:75px}.two{grid-template-columns:1fr}.sizes{grid-template-columns:1fr 1fr 1fr}.quiz-modal,.order-modal{padding:20px}.quiz-top{margin-top:25px}.result-actions .btn{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+
+<div class="perfume-scene">
+  <div class="perfume">
+    <div class="cap"></div>
+    <div class="neck"></div>
+    <div class="bottle">
+      <div class="liquid"></div>
+      <div class="shine"></div>
+      <div class="label">
+        <small>SCENTMATCH</small>
+        <strong>ÉLÉGANCE</strong>
+        <span>EAU DE PARFUM</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<style>
+.perfume-scene {
+  min-height: 420px;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(circle at 50% 55%, #f8d9d5, transparent 55%),
+    linear-gradient(135deg, #f8eee9, #e8d4cd);
+  overflow: hidden;
+}
+
+.perfume {
+  position: relative;
+  width: 190px;
+  height: 300px;
+  filter: drop-shadow(0 25px 18px #5c373744);
+}
+
+.cap {
+  position: absolute;
+  top: 0;
+  left: 62px;
+  width: 66px;
+  height: 65px;
+  border-radius: 10px 10px 5px 5px;
+  background: linear-gradient(90deg,#8c6847,#f4d7a2,#a77b4e);
+  box-shadow: inset 5px 0 8px #fff8;
+}
+
+.neck {
+  position: absolute;
+  top: 63px;
+  left: 75px;
+  width: 40px;
+  height: 28px;
+  background: linear-gradient(90deg,#b8a18b,#fff,#b69b83);
+}
+
+.bottle {
+  position: absolute;
+  top: 85px;
+  width: 190px;
+  height: 205px;
+  border: 3px solid #ffffffc9;
+  border-radius: 35px 35px 27px 27px;
+  background: linear-gradient(
+    110deg,
+    #ffffffa8,
+    #ffffff20 25%,
+    #ffffff66 48%,
+    #ffffff18 75%,
+    #ffffff99
+  );
+  box-shadow:
+    inset 8px 0 15px #fff9,
+    inset -8px 0 15px #ffffff77,
+    0 0 20px #ffffff80;
+  overflow: hidden;
+}
+
+.liquid {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 68%;
+  background: linear-gradient(
+    90deg,
+    #d58c5bcc,
+    #f6c78acc,
+    #c77c49dd
+  );
+  border-radius: 0 0 23px 23px;
+}
+
+.shine {
+  position: absolute;
+  top: 15px;
+  left: 14px;
+  width: 17px;
+  height: 145px;
+  border-radius: 50%;
+  background: #ffffffa8;
+  filter: blur(5px);
+}
+
+.label {
+  position: absolute;
+  top: 65px;
+  left: 25px;
+  width: 134px;
+  height: 70px;
+  background: #f8eee4e8;
+  color: #49352a;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  border: 1px solid #c9a77d;
+  letter-spacing: 2px;
+}
+
+.label small { font-size: 8px; }
+.label strong { font-family: Georgia,serif; font-size: 17px; }
+.label span { font-size: 7px; }
+</style>
 </style>
 </head>
 <body>
