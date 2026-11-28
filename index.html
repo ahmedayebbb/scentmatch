@@ -22,13 +22,12 @@
 .faq-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:55px}.faq-list details{border-top:1px solid var(--line);padding:19px 0}.faq-list details:last-child{border-bottom:1px solid var(--line)}.faq-list summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:15px;font-weight:600}.faq-list summary::-webkit-details-marker{display:none}.faq-list summary:after{content:'+';font-size:1.3rem;color:var(--gold)}.faq-list details[open] summary:after{content:'−'}.faq-list p{color:var(--muted);padding-top:12px}
 .newsletter{background:var(--ink);color:white;text-align:center;padding:76px 0}.newsletter p{color:rgba(255,255,255,.72);margin:14px auto 24px;max-width:600px}.newsletter-form{display:flex;max-width:510px;margin:auto;gap:9px}.newsletter-form input{flex:1;min-width:0;padding:14px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:white;border-radius:2px}.newsletter-form input::placeholder{color:rgba(255,255,255,.55)}.newsletter-form button{white-space:nowrap}.form-msg{margin-top:12px;font-size:.9rem}
 .footer{padding:45px 0 25px;background:#1c1023;color:#f6eee8}.footer-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:30px;padding-bottom:35px}.footer .brand{display:inline-block;margin-bottom:12px}.footer p{color:rgba(255,255,255,.62);max-width:330px;font-size:.9rem}.footer h4{margin:0 0 12px;font-size:.9rem}.footer-links{display:grid;gap:8px;color:rgba(255,255,255,.72);font-size:.9rem}.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:18px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:rgba(255,255,255,.5);font-size:.82rem}
-/* quiz modal */.modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(20,10,26,.75);backdrop-filter:blur(6px)}.modal.open{display:flex}.quiz-modal{background:var(--paper);color:var(--ink);width:min(760px,100%);max-height:92vh;overflow:auto;padding:clamp(22px,4vw,40px);position:relative}.close-modal{position:absolute;right:18px;top:15px;border:0;background:none;font-size:1.7rem;color:var(--ink)}.quiz-top{display:flex;justify-content:space-between;gap:12px;font-size:.85rem;color:var(--muted);margin:20px 0 10px}.progress{height:4px;background:var(--line);margin-bottom:27px}.progress span{height:100%;display:block;background:var(--gold);width:0;transition:width .3s}.quiz-modal h2{font-size:clamp(1.7rem,4vw,2.6rem);margin-bottom:22px}.answers{display:grid;grid-template-columns:1fr 1fr;gap:12px}.answer{border:1px solid var(--line);background:var(--bg);padding:16px;text-align:left;display:flex;gap:13px;align-items:center;min-height:90px;transition:.2s}.answer:hover,.answer:focus{border-color:var(--gold);background:#f0e6db}.answer .emoji{font-size:1.55rem}.answer b{display:block;font-size:.94rem}.answer small{color:var(--muted);display:block;margin-top:2px}.quiz-controls{display:flex;justify-content:space-between;margin-top:22px}.result{padding-top:5px}.result-img{display:block;width:min(300px,70%);aspect-ratio:8/9;object-fit:cover;border-radius:6px;margin:6px auto 20px;box-shadow:var(--shadow)}.result-badge{display:inline-block;color:var(--gold);text-transform:uppercase;letter-spacing:.15em;font-size:.75rem;font-weight:700}.result h2{margin:8px 0 12px}.result p{color:var(--muted);max-width:600px}.result-notes{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.result-notes span{border:1px solid var(--gold);padding:5px 12px;border-radius:99px;font-size:.88rem}.result-meta{display:flex;gap:25px;flex-wrap:wrap;margin:15px 0 24px;font-size:.9rem}.result-meta b{display:block}.result-actions{display:flex;gap:10px;flex-wrap:wrap}
-/* order modal */.order-modal{background:var(--paper);color:var(--ink);width:min(680px,100%);max-height:92vh;overflow:auto;padding:clamp(22px,4vw,36px);position:relative}.order-modal h2{font-size:2rem;margin:15px 0 20px}.order-form{display:grid;gap:14px}.order-form label{display:block;font-size:.87rem;font-weight:700;margin-bottom:5px}.order-form input,.order-form select{width:100%;padding:12px;border:1px solid var(--line);background:white;color:var(--ink);border-radius:3px}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.sizes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.sizes label{border:1px solid var(--line);padding:12px;text-align:center;cursor:pointer;margin:0}.sizes input{width:auto;margin-right:4px}.sizes label:has(input:checked){border-color:var(--gold);background:#f5ecdf}.order-summary{background:var(--bg);padding:15px;margin-top:6px}.summary-line{display:flex;justify-content:space-between;gap:12px;padding:6px 0}.summary-line.total{border-top:1px solid var(--line);margin-top:5px;padding-top:12px;font-weight:700;font-size:1.15rem}.success{text-align:center;padding:20px 0}.success .check{font-size:3rem;color:var(--green)}.success h2{margin:12px 0}.success p{color:var(--muted);margin-bottom:18px}
+.modal{position:fixed;inset:0;z-index:100;display:none;align-items:center;justify-content:center;padding:18px;background:rgba(20,10,26,.75);backdrop-filter:blur(6px)}.modal.open{display:flex}.quiz-modal{background:var(--paper);color:var(--ink);width:min(760px,100%);max-height:92vh;overflow:auto;padding:clamp(22px,4vw,40px);position:relative}.close-modal{position:absolute;right:18px;top:15px;border:0;background:none;font-size:1.7rem;color:var(--ink)}.quiz-top{display:flex;justify-content:space-between;gap:12px;font-size:.85rem;color:var(--muted);margin:20px 0 10px}.progress{height:4px;background:var(--line);margin-bottom:27px}.progress span{height:100%;display:block;background:var(--gold);width:0;transition:width .3s}.quiz-modal h2{font-size:clamp(1.7rem,4vw,2.6rem);margin-bottom:22px}.answers{display:grid;grid-template-columns:1fr 1fr;gap:12px}.answer{border:1px solid var(--line);background:var(--bg);padding:16px;text-align:left;display:flex;gap:13px;align-items:center;min-height:90px;transition:.2s}.answer:hover,.answer:focus{border-color:var(--gold);background:#f0e6db}.answer .emoji{font-size:1.55rem}.answer b{display:block;font-size:.94rem}.answer small{color:var(--muted);display:block;margin-top:2px}.quiz-controls{display:flex;justify-content:space-between;margin-top:22px}.result{padding-top:5px}.result-img{display:block;width:min(300px,70%);aspect-ratio:8/9;object-fit:cover;border-radius:6px;margin:6px auto 20px;box-shadow:var(--shadow)}.result-badge{display:inline-block;color:var(--gold);text-transform:uppercase;letter-spacing:.15em;font-size:.75rem;font-weight:700}.result h2{margin:8px 0 12px}.result p{color:var(--muted);max-width:600px}.result-notes{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}.result-notes span{border:1px solid var(--gold);padding:5px 12px;border-radius:99px;font-size:.88rem}.result-meta{display:flex;gap:25px;flex-wrap:wrap;margin:15px 0 24px;font-size:.9rem}.result-meta b{display:block}.result-actions{display:flex;gap:10px;flex-wrap:wrap}
+.order-modal{background:var(--paper);color:var(--ink);width:min(680px,100%);max-height:92vh;overflow:auto;padding:clamp(22px,4vw,36px);position:relative}.order-modal h2{font-size:2rem;margin:15px 0 20px}.order-form{display:grid;gap:14px}.order-form label{display:block;font-size:.87rem;font-weight:700;margin-bottom:5px}.order-form input,.order-form select{width:100%;padding:12px;border:1px solid var(--line);background:white;color:var(--ink);border-radius:3px}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.sizes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.sizes label{border:1px solid var(--line);padding:12px;text-align:center;cursor:pointer;margin:0}.sizes input{width:auto;margin-right:4px}.sizes label:has(input:checked){border-color:var(--gold);background:#f5ecdf}.order-summary{background:var(--bg);padding:15px;margin-top:6px}.summary-line{display:flex;justify-content:space-between;gap:12px;padding:6px 0}.summary-line.total{border-top:1px solid var(--line);margin-top:5px;padding-top:12px;font-weight:700;font-size:1.15rem}.success{text-align:center;padding:20px 0}.success .check{font-size:3rem;color:var(--green)}.success h2{margin:12px 0}.success p{color:var(--muted);margin-bottom:18px}
 .toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);background:var(--ink);color:white;padding:13px 20px;z-index:120;opacity:0;pointer-events:none;transition:.25s;max-width:calc(100% - 30px);text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}.reveal{opacity:0;transform:translateY(20px);transition:.65s}.reveal.visible{opacity:1;transform:none}
 @media(max-width:960px){.hero-grid,.story-grid,.quiz-grid,.personal-grid,.eco-grid{grid-template-columns:1fr;gap:38px}.hero-visual{max-width:620px;margin:0 auto;width:100%;min-height:440px}.hero-visual img{height:440px}.hero-copy{max-width:720px}.products-grid{grid-template-columns:repeat(2,1fr)}.promise-grid{grid-template-columns:repeat(2,1fr)}.story-image{height:420px}.quiz-image{height:360px}.personal-grid{gap:28px}.eco-image{height:380px}.faq-grid{grid-template-columns:1fr;gap:30px}.footer-grid{grid-template-columns:1fr 1fr}.footer-grid>div:first-child{grid-column:1/-1}}
 @media(max-width:700px){.container{width:min(100% - 32px,1160px)}.section{padding:70px 0}.nav{height:66px}.hamb{display:block}.navlinks{display:none;position:fixed;inset:66px 0 auto;background:var(--bg);padding:22px 24px 28px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch;gap:18px}.navlinks.open{display:flex}.navlinks .btn{width:100%}.hero{padding:42px 0 56px}.hero-grid{gap:30px}.hero-visual,.hero-visual img{height:390px;min-height:390px}.float-note{left:30px;top:48px}.hero-label{left:12px;right:12px;bottom:12px;padding:13px}.micro-trust{gap:12px}.promise-grid{gap:15px;padding:20px 0}.promise-item{align-items:flex-start;gap:9px}.promise-icon{width:34px;height:34px}.promise-item small{font-size:.78rem}.story-image{height:350px;border-radius:5px 90px 5px 5px}.quiz-image{height:300px}.products-grid{gap:12px}.product-image{height:230px}.product-body{padding:14px}.product-body h3{font-size:1.25rem}.product-body .notes{font-size:.78rem}.product-price{align-items:flex-start;gap:8px;flex-direction:column}.product-price .btn{width:100%}.personal{padding:70px 0}.engrave-card{min-height:270px;padding:24px}.eco-image{height:310px}.review-grid{grid-template-columns:1fr}.newsletter{padding:60px 0}.newsletter-form{flex-direction:column}.newsletter-form button{width:100%}.footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}.answers{grid-template-columns:1fr}.answer{min-height:75px}.two{grid-template-columns:1fr}.sizes{grid-template-columns:1fr 1fr 1fr}.quiz-modal,.order-modal{padding:20px}.quiz-top{margin-top:25px}.result-actions .btn{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
-
 
 /* ===== MODERN REDESIGN ===== */
 :root{--radius:28px;--grad:linear-gradient(135deg,#3b2150,#26152f);--goldgrad:linear-gradient(135deg,#d8b06d,#b88a48)}
@@ -144,14 +143,14 @@ body{background:#0e0b13 radial-gradient(900px 600px at 100% 0,rgba(227,161,160,.
 <div class="announcement">SITE DE DÉMONSTRATION · LIVRAISON EN TUNISIE · PAIEMENT À LA LIVRAISON (SIMULÉ)</div>
 <header class="header"><div class="container nav"><a class="brand" href="#home">Scent<span>Match</span></a><button class="hamb" id="hamb" aria-label="Ouvrir le menu" aria-expanded="false">☰</button><nav class="navlinks" id="navlinks"><a href="#home">Accueil</a><a href="#story">Notre histoire</a><a href="#collection">La collection</a><a href="#eco">Nos engagements</a><a class="btn btn-small" href="#" onclick="openQuiz();return false">Trouver mon parfum ↗</a></nav></div></header>
 <main>
-<section class="hero" id="home"><div class="container hero-grid"><div class="hero-copy reveal"><div class="eyebrow">La parfumerie, à votre image</div><h1>Your scent.<br><em>Your story.</em></h1><p>Et si votre parfum racontait quelque chose que les mots ne disent pas ? Découvrez une signature olfactive créée autour de votre personnalité.</p><div class="hero-actions"><button class="btn" onclick="openQuiz()">Découvrir mon parfum <span>↗</span></button><a class="btn btn-outline" href="#collection">Explorer la collection</a></div><div class="micro-trust"><span>Composé selon vos goûts</span><span>Flacon personnalisé</span></div></div><div class="hero-visual reveal"><img data-scene="hero" alt="Flacon de parfum dans une ambiance luxueuse"><div class="float-note">Un parfum qui vous ressemble<b>À partir de 89 DT</b></div><div class="hero-label"><div><small>Votre prochaine signature</small><strong>Une fragrance. Une émotion.</strong></div><div class="round">✦</div></div></div></div></section>
+<section class="hero" id="home"><div class="container hero-grid"><div class="hero-copy reveal"><div class="eyebrow">La parfumerie, à votre image</div><h1>Your scent.<br><em>Your story.</em></h1><p>Et si votre parfum racontait quelque chose que les mots ne disent pas ? Découvrez une signature olfactive créée autour de votre personnalité.</p><div class="hero-actions"><button class="btn" onclick="openQuiz()">Découvrir mon parfum <span>↗</span></button><a class="btn btn-outline" href="#collection">Explorer la collection</a></div><div class="micro-trust"><span>Composé selon vos goûts</span><span>Flacon personnalisé</span></div></div><div class="hero-visual reveal"><img src="images/hero.jpg" data-scene="hero" alt="Flacon de parfum dans une ambiance luxueuse"><div class="float-note">Un parfum qui vous ressemble<b>À partir de 89 DT</b></div><div class="hero-label"><div><small>Votre prochaine signature</small><strong>Une fragrance. Une émotion.</strong></div><div class="round">✦</div></div></div></div></section>
 <div class="marquee" aria-hidden="true"><div class="track"><span>Rose <b>✦</b></span><span>Ambre <b>✦</b></span><span>Cèdre <b>✦</b></span><span>Bergamote <b>✦</b></span><span>Vanille <b>✦</b></span><span>Vétiver <b>✦</b></span><span>Néroli <b>✦</b></span><span>Musc blanc <b>✦</b></span><span>Tonka <b>✦</b></span><span>Pivoine <b>✦</b></span><span>Rose <b>✦</b></span><span>Ambre <b>✦</b></span><span>Cèdre <b>✦</b></span><span>Bergamote <b>✦</b></span><span>Vanille <b>✦</b></span><span>Vétiver <b>✦</b></span><span>Néroli <b>✦</b></span><span>Musc blanc <b>✦</b></span><span>Tonka <b>✦</b></span><span>Pivoine <b>✦</b></span></div></div>
 <section class="promise"><div class="container promise-grid"><div class="promise-item"><div class="promise-icon">✧</div><div><b>Personnalisé</b><small>Selon vos préférences</small></div></div><div class="promise-item"><div class="promise-icon">◇</div><div><b>Échantillons</b><small>Testez votre sélection</small></div></div><div class="promise-item"><div class="promise-icon">⌁</div><div><b>Gravure</b><small>Votre prénom sur le flacon</small></div></div><div class="promise-item"><div class="promise-icon">♧</div><div><b>Rechargeable</b><small>Une démarche durable</small></div></div></div></section>
-<section class="section" id="story"><div class="container story-grid"><div class="story-image reveal"><img data-scene="story" alt="Composition parfumée et matières naturelles"></div><div class="story-copy reveal"><div class="eyebrow">L'art de vous reconnaître</div><h2>Un parfum ne se choisit pas. Il se <em>ressent.</em></h2><p>Chez ScentMatch, nous croyons que chaque personne possède son propre univers olfactif. Des notes fraîches qui réveillent, des fleurs délicates, des bois profonds ou des accords chaleureux : votre personnalité devient notre inspiration.</p><p>Notre quiz vous guide vers une famille olfactive qui vous ressemble. Et votre prénom donne à votre flacon une touche unique.</p><a class="text-link" href="#collection">Rencontrer nos signatures →</a></div></div></section>
-<section class="section quiz-promo" id="quiz-promo"><div class="container quiz-grid"><div class="quiz-image reveal"><img data-scene="quiz" alt="Univers élégant de parfumerie"></div><div class="quiz-copy reveal"><div class="eyebrow">Votre expérience olfactive</div><h2>7 questions.<br>Une signature qui vous ressemble.</h2><p>Ambiance, style, saison, souvenirs… En quelques instants, découvrez le parfum qui correspond à votre univers.</p><div class="quiz-features"><span>Rapide et intuitif</span><span>Une recommandation personnalisée</span><span>Découvrez vos notes favorites</span></div><button class="btn btn-gold" onclick="openQuiz()">Commencer mon quiz →</button></div></div></section>
+<section class="section" id="story"><div class="container story-grid"><div class="story-image reveal"><img src="images/story.jpg" data-scene="story" alt="Composition parfumée et matières naturelles"></div><div class="story-copy reveal"><div class="eyebrow">L'art de vous reconnaître</div><h2>Un parfum ne se choisit pas. Il se <em>ressent.</em></h2><p>Chez ScentMatch, nous croyons que chaque personne possède son propre univers olfactif. Des notes fraîches qui réveillent, des fleurs délicates, des bois profonds ou des accords chaleureux : votre personnalité devient notre inspiration.</p><p>Notre quiz vous guide vers une famille olfactive qui vous ressemble. Et votre prénom donne à votre flacon une touche unique.</p><a class="text-link" href="#collection">Rencontrer nos signatures →</a></div></div></section>
+<section class="section quiz-promo" id="quiz-promo"><div class="container quiz-grid"><div class="quiz-image reveal"><img src="images/quiz.jpg" data-scene="quiz" alt="Univers élégant de parfumerie"></div><div class="quiz-copy reveal"><div class="eyebrow">Votre expérience olfactive</div><h2>7 questions.<br>Une signature qui vous ressemble.</h2><p>Ambiance, style, saison, souvenirs… En quelques instants, découvrez le parfum qui correspond à votre univers.</p><div class="quiz-features"><span>Rapide et intuitif</span><span>Une recommandation personnalisée</span><span>Découvrez vos notes favorites</span></div><button class="btn btn-gold" onclick="openQuiz()">Commencer mon quiz →</button></div></div></section>
 <section class="section products" id="collection"><div class="container"><div class="section-head reveal"><div class="eyebrow">Les signatures ScentMatch</div><h2>Quatre univers.<br>Quatre façons d'être vous.</h2><p>Découvrez nos familles olfactives. Votre quiz vous aidera à trouver celle qui vous correspond le mieux.</p></div><div class="products-grid" id="productGrid"></div><p class="collection-note">Chaque signature est proposée en 30 ml, 50 ml et 100 ml. Prix affichés à titre de démonstration.</p></div></section>
 <section class="personal"><div class="container personal-grid"><div class="engrave-card reveal"><div class="engrave-preview"><div class="brand">SCENTMATCH</div><div class="name" id="engravedName">Votre prénom</div><small>YOUR SIGNATURE</small></div></div><div class="personal-copy reveal"><div class="eyebrow">Une création personnelle</div><h2>Votre prénom.<br>Votre flacon.</h2><p>Un détail qui transforme votre parfum en objet personnel — ou en cadeau mémorable. Entrez votre prénom pour voir l'aperçu de la gravure.</p><label for="namePreview">Prénom à graver</label><input id="namePreview" maxlength="14" placeholder="Ex. Amira" autocomplete="given-name"><p class="muted" style="font-size:.85rem">La gravure est simulée sur cet aperçu de démonstration.</p></div></div></section>
-<section class="section eco" id="eco"><div class="container eco-grid"><div class="eco-image reveal"><img data-scene="eco" alt="Packaging naturel et matières écologiques"></div><div class="eco-copy reveal"><div class="eyebrow">Moins, mais mieux</div><h2>Un coffret pensé avec intention.</h2><p>Nous imaginons une expérience qui valorise la beauté du produit tout en encourageant des choix plus responsables.</p><div class="eco-list"><div><i>✦</i><span>Un emballage à l'esthétique épurée, avec moins de superflu.</span></div><div><i>✦</i><span>Un flacon en verre, conçu pour être conservé.</span></div><div><i>✦</i><span>Une idée de recharge pour prolonger votre fragrance favorite.</span></div></div></div></div></section>
+<section class="section eco" id="eco"><div class="container eco-grid"><div class="eco-image reveal"><img src="images/eco.jpg" data-scene="eco" alt="Packaging naturel et matières écologiques"></div><div class="eco-copy reveal"><div class="eyebrow">Moins, mais mieux</div><h2>Un coffret pensé avec intention.</h2><p>Nous imaginons une expérience qui valorise la beauté du produit tout en encourageant des choix plus responsables.</p><div class="eco-list"><div><i>✦</i><span>Un emballage à l'esthétique épurée, avec moins de superflu.</span></div><div><i>✦</i><span>Un flacon en verre, conçu pour être conservé.</span></div><div><i>✦</i><span>Une idée de recharge pour prolonger votre fragrance favorite.</span></div></div></div></div></section>
 <section class="section reviews"><div class="container"><div class="section-head reveal"><div class="eyebrow">Ils découvrent leur signature</div><h2>Une expérience à raconter.</h2><p>Exemples de retours clients — à remplacer par des avis authentiques lors du lancement.</p></div><div class="review-grid"><article class="review reveal"><div class="stars">★★★★★</div><p>« Le quiz m'a fait découvrir une famille olfactive que je n'aurais pas choisie spontanément. »</p><small>Cliente — exemple de témoignage</small></article><article class="review reveal"><div class="stars">★★★★★</div><p>« Le flacon personnalisé est une jolie idée cadeau. L'expérience est simple et originale. »</p><small>Client — exemple de témoignage</small></article><article class="review reveal"><div class="stars">★★★★★</div><p>« J'aime le fait de pouvoir explorer les notes avant de choisir mon parfum. »</p><small>Cliente — exemple de témoignage</small></article></div><p class="demo-note">Avis illustratifs, non issus de clients réels.</p></div></section>
 <section class="section" id="faq"><div class="container faq-grid"><div class="section-head reveal"><div class="eyebrow">Besoin d'en savoir plus ?</div><h2>Questions fréquentes.</h2><p>Quelques réponses pour vous guider avant votre découverte.</p></div><div class="faq-list reveal"><details><summary>Comment fonctionne le quiz olfactif ?</summary><p>Répondez à sept questions sur vos ambiances, vos goûts et votre style. Le quiz vous propose ensuite une famille olfactive selon vos réponses.</p></details><details><summary>Quels formats sont proposés ?</summary><p>La démonstration propose trois formats : 30 ml, 50 ml et 100 ml. Les prix et la disponibilité sont à confirmer lors du lancement réel.</p></details><details><summary>Le prénom est-il gravé sur le flacon ?</summary><p>Le site montre un aperçu de personnalisation. La gravure réelle dépendra de la disponibilité du service de production.</p></details><details><summary>Comment se passe la livraison et le paiement ?</summary><p>La maquette présente le paiement à la livraison. Les délais, frais et zones desservies devront être confirmés par l'équipe avant mise en ligne.</p></details><details><summary>Mes réponses au quiz sont-elles enregistrées ?</summary><p>Non, cette version de démonstration traite le quiz dans votre navigateur et n'enregistre pas vos réponses sur un serveur.</p></details></div></div></section>
 <section class="newsletter"><div class="container"><div class="eyebrow">Le cercle ScentMatch</div><h2>Une note de beauté dans votre boîte mail.</h2><p>Conseils olfactifs, nouveautés et une offre de bienvenue à découvrir.</p><form class="newsletter-form" id="newsletterForm"><input type="email" id="newsletterEmail" placeholder="Votre adresse e-mail" aria-label="Adresse e-mail" required><button class="btn btn-gold" type="submit">M'inscrire ↗</button></form><div class="form-msg" id="newsletterMsg" aria-live="polite"></div></div></section>
@@ -161,132 +160,174 @@ body{background:#0e0b13 radial-gradient(900px 600px at 100% 0,rgba(227,161,160,.
 <div class="modal" id="quizModal" role="dialog" aria-modal="true" aria-label="Quiz olfactif"><div class="quiz-modal"><button class="close-modal" onclick="closeQuiz()" aria-label="Fermer">×</button><div id="quizContent"></div></div></div>
 <div class="modal" id="orderModal" role="dialog" aria-modal="true" aria-label="Commande de démonstration"><div class="order-modal"><button class="close-modal" onclick="closeOrder()" aria-label="Fermer">×</button><div id="orderContent"></div></div></div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
 <script>
-const THEMES={
- hero:{box:['#fff7ef','#ead0c0'],dark:false,bg:['#8a4659','#180d1b'],liq:['#f9bfa8','#e8866a'],acc:'#ff9a3c',prop:'berries',bark:['#9a5f48','#4a281d'],sub:'ÉLÉGANCE'},
- a:{box:['#fff1f3','#eebfca'],dark:false,bg:['#b05a75','#26111f'],liq:['#f8c9cf','#d98597'],acc:'#ff8fa3',prop:'petals',bark:['#a98a7c','#5a4036'],sub:'AUBE FLORALE'},
- n:{box:['#3b4770','#1a2140'],dark:true,bg:['#47588a','#0b101f'],liq:['#b4825a','#5a3825'],acc:'#d9a35f',prop:'wood',bark:['#6d4c3b','#25160f'],sub:'BOIS NOCTURNE'},
- s:{box:['#fff9e2','#f2d36f'],dark:false,bg:['#eab045','#42260a'],liq:['#fbe08a','#eea92b'],acc:'#ffd34d',prop:'citrus',bark:['#b98d5e','#6a4528'],sub:'AGRUMES SOLAIRES'},
- m:{box:['#6c3b22','#2c160b'],dark:true,bg:['#a8653a','#1a0d07'],liq:['#dea055','#8a4620'],acc:'#ffb454',prop:'amber',bark:['#7d4c36','#2a1710'],sub:'AMBRE VELOURS'},
- story:{box:['#fff1f2','#e9b9c3'],dark:false,bg:['#b9607a','#26111f'],liq:['#f6c3c6','#d28496'],acc:'#ff8fa3',prop:'petals',bark:['#a58a7a','#5a4036'],sub:'ÉLÉGANCE'},
- quiz:{box:['#4b3068','#20113a'],dark:true,bg:['#8452a6','#130a20'],liq:['#e6b985','#9a6636'],acc:'#ffb454',prop:'amber',bark:['#5a4048','#1e1218'],sub:'VOTRE SIGNATURE'},
- eco:{box:['#d9c9a5','#a8976b'],dark:false,bg:['#6a9772','#0e2117'],liq:['#e3ebb8','#8fb06c'],acc:'#d8f0a8',prop:'leaves',bark:['#8d7352','#3a2d1e'],sub:'NATURE'}
+const sceneImages = {
+  hero: 'images/hero.jpg',
+  story: 'images/story.jpg',
+  quiz: 'images/quiz.jpg',
+  eco: 'images/eco.jpg'
 };
-function leaf(x,y,rot,len,col){const w=len*.3;return `<g transform="translate(${x} ${y}) rotate(${rot})"><path d="M0 0 Q${len/2} ${-w} ${len} 0 Q${len/2} ${w} 0 0Z" fill="${col}"/><path d="M0 0 L${len*.95} 0" stroke="#fff" stroke-opacity=".3" stroke-width="2"/></g>`}
-function flower(cx,cy,r,c1,c2){let o='';for(let i=0;i<10;i++)o+=`<ellipse cx="${cx}" cy="${cy-r*.58}" rx="${r*.36}" ry="${r*.62}" transform="rotate(${i*36} ${cx} ${cy})" fill="${c1}" stroke="${c2}" stroke-width="1.5"/>`;for(let i=0;i<8;i++)o+=`<ellipse cx="${cx}" cy="${cy-r*.34}" rx="${r*.24}" ry="${r*.38}" transform="rotate(${i*45+20} ${cx} ${cy})" fill="${c2}" fill-opacity=".75"/>`;return o+`<circle cx="${cx}" cy="${cy}" r="${r*.12}" fill="#f1c86b"/>`}
-function slice(cx,cy,r){let o=`<circle cx="${cx}" cy="${cy}" r="${r}" fill="#f1bf2c"/><circle cx="${cx}" cy="${cy}" r="${r*.91}" fill="#fff2b0"/><circle cx="${cx}" cy="${cy}" r="${r*.84}" fill="#f9dc6a"/>`;for(let i=0;i<8;i++){const a=i*Math.PI/4;o+=`<line x1="${cx}" y1="${cy}" x2="${cx+Math.cos(a)*r*.86}" y2="${cy+Math.sin(a)*r*.86}" stroke="#fff2b0" stroke-width="5"/>`}return o+`<circle cx="${cx}" cy="${cy}" r="${r*.07}" fill="#fff2b0"/>`}
-function berries(pts){return pts.map(([x,y,r])=>`<circle cx="${x}" cy="${y}" r="${r}" fill="url(#ber)"/><circle cx="${x-r*.3}" cy="${y-r*.35}" r="${r*.28}" fill="#fff" fill-opacity=".7"/>`).join('')}
-function cube(x,y,s){return `<g transform="translate(${x} ${y})"><polygon points="0,${-s*.5} ${s},${-s*.2} 0,${s*.2} ${-s},${-s*.2}" fill="#fffaf0"/><polygon points="${-s},${-s*.2} 0,${s*.2} 0,${s*1.1} ${-s},${s*.7}" fill="#eadcc0"/><polygon points="${s},${-s*.2} 0,${s*.2} 0,${s*1.1} ${s},${s*.7}" fill="#d8c8a6"/></g>`}
-function stone(x,y,s,rot){return `<g transform="translate(${x} ${y}) rotate(${rot})"><polygon points="${-s},${s*.1} ${-s*.5},${-s*.7} ${s*.4},${-s*.8} ${s},${-s*.1} ${s*.6},${s*.7} ${-s*.4},${s*.8}" fill="url(#amb)" stroke="#ffe3a0" stroke-opacity=".6" stroke-width="2"/><polygon points="${-s*.5},${-s*.7} ${s*.4},${-s*.8} ${s*.1},${-s*.1} ${-s*.6},${-s*.2}" fill="#fff" fill-opacity=".3"/></g>`}
-function scene(k){
- const t=THEMES[k],[b1,b2]=t.bg,[l1,l2]=t.liq,[k1,k2]=t.bark,A=t.acc;
- let s=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 900"><defs>
-<radialGradient id="bg" cx=".5" cy=".42" r=".85"><stop offset="0" stop-color="${b1}"/><stop offset="1" stop-color="${b2}"/></radialGradient>
-<radialGradient id="vig" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".32"/></radialGradient>
-<linearGradient id="liq" x1="0" x2="1"><stop offset="0" stop-color="${l2}"/><stop offset=".3" stop-color="${l1}"/><stop offset=".7" stop-color="${l1}"/><stop offset="1" stop-color="${l2}"/></linearGradient>
-<linearGradient id="liqv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".3"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".2"/></linearGradient>
-<linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#6e4f24"/><stop offset=".22" stop-color="#f6e1a0"/><stop offset=".5" stop-color="#b38b41"/><stop offset=".78" stop-color="#fbeab8"/><stop offset="1" stop-color="#654620"/></linearGradient>
-<linearGradient id="glass" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".8"/><stop offset=".14" stop-color="#fff" stop-opacity=".1"/><stop offset=".86" stop-color="#fff" stop-opacity=".08"/><stop offset="1" stop-color="#fff" stop-opacity=".65"/></linearGradient>
-<linearGradient id="cap" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".95"/><stop offset=".5" stop-color="#dbe4ee" stop-opacity=".45"/><stop offset="1" stop-color="#fff" stop-opacity=".9"/></linearGradient>
-<linearGradient id="bark" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${k1}"/><stop offset="1" stop-color="${k2}"/></linearGradient>
-<linearGradient id="amb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffd988"/><stop offset=".55" stop-color="#f08c26"/><stop offset="1" stop-color="#b24d10"/></linearGradient>
-<radialGradient id="ber" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#ff6a5a"/><stop offset="1" stop-color="#b3162c"/></radialGradient>
-<linearGradient id="boxg" x1="0" x2="1"><stop offset="0" stop-color="${t.box[0]}"/><stop offset="1" stop-color="${t.box[1]}"/></linearGradient>
-<filter id="bl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
-<filter id="bl2" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.5"/></filter>
-<filter id="rough" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="3" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="30"/></filter>
-</defs><rect width="800" height="900" fill="url(#bg)"/>`;
- // bokeh
- [[110,140,70],[690,110,55],[620,330,45],[150,420,40],[730,520,60],[60,640,50]].forEach(([x,y,r])=>s+=`<circle cx="${x}" cy="${y}" r="${r}" fill="${A}" fill-opacity=".22" filter="url(#bl)"/>`);
- // back props
- s+=`<g transform="translate(800 0) scale(-1 1)">`;
- const P=t.prop;
- if(P==='berries'||P==='wood'||P==='leaves'){
-  s+=`<path d="M705 820 Q640 590 700 330" stroke="#6a3b22" stroke-width="9" fill="none" stroke-linecap="round"/><path d="M690 520 Q760 470 780 400" stroke="#6a3b22" stroke-width="6" fill="none"/>`;
-  const gc=P==='wood'?'#3f5a38':P==='leaves'?'#4f8a4a':'#5f8f3a';
-  [[698,380,-30,110],[690,450,25,100],[702,540,-45,120],[686,610,40,90],[700,330,-70,90],[760,430,-20,90]].forEach(([x,y,r,l])=>s+=leaf(x,y,r,l,gc));
-  if(P!=='leaves')s+=berries([[690,350,13],[715,372,13],[672,378,13],[700,405,13],[726,420,12],[682,432,12],[740,455,11],[766,438,11],[752,480,10],[705,455,12]]);
-  else [[120,330,-60,150],[90,450,-20,140],[140,560,-80,130],[610,260,-110,150]].forEach(([x,y,r,l])=>s+=leaf(x,y,r,l,'#5d9a52'));
-  if(P!=='leaves')[[130,640,-120,120],[90,560,-90,110],[170,700,-60,100]].forEach(([x,y,r,l])=>s+=leaf(x,y,r,l,gc));
- }
- if(P==='petals'){s+=flower(130,520,95,'#f7c9d0','#e79aad')+flower(690,470,80,'#fbd9dc','#eaa1b3')+flower(110,300,50,'#fbd0d6','#e79aad');[[610,340,-60,110],[200,640,-140,110],[680,640,-30,100]].forEach(([x,y,r,l])=>s+=leaf(x,y,r,l,'#7a9a68'))}
- if(P==='citrus'){s+=slice(130,610,100)+slice(690,540,82);[[620,420,-60,120],[160,470,-110,120],[740,660,-120,100]].forEach(([x,y,r,l])=>s+=leaf(x,y,r,l,'#5f8f3a'))}
- if(P==='amber'){s+=`<path d="M70 820 Q40 600 150 430" stroke="#4a2a1c" stroke-width="16" fill="none" stroke-linecap="round"/><path d="M740 830 Q780 620 650 400" stroke="#4a2a1c" stroke-width="14" fill="none" stroke-linecap="round"/><path d="M70 820 Q40 600 150 430" stroke="#a37a5a" stroke-opacity=".35" stroke-width="4" fill="none"/>`}
- s+=`</g>`;
- // contact shadow
- s+=`<ellipse cx="405" cy="790" rx="190" ry="26" fill="#000" fill-opacity=".38" filter="url(#bl2)"/>`;
 
- { const F=t.dark?'#dcb56c':'#a77f3c',W=t.sub.split(' '),L=W.length>1?[W[0],W.slice(1).join(' ')]:[t.sub];
- s+=`<ellipse cx="650" cy="806" rx="130" ry="20" fill="#000" fill-opacity=".35" filter="url(#bl2)"/><g transform="translate(548 462)"><g transform="skewY(-4)"><rect width="170" height="340" fill="url(#boxg)"/><rect width="26" height="340" fill="#fff" fill-opacity=".14"/><rect x="13" y="13" width="144" height="314" fill="none" stroke="${F}" stroke-opacity=".75" stroke-width="1.5"/><rect x="19" y="19" width="132" height="302" fill="none" stroke="${F}" stroke-opacity=".35"/><polygon points="170,0 208,-14 208,326 170,340" fill="${t.box[1]}"/><polygon points="170,0 208,-14 208,326 170,340" fill="#000" fill-opacity=".22"/><polygon points="0,0 38,-14 208,-14 170,0" fill="${t.box[0]}"/><polygon points="0,0 38,-14 208,-14 170,0" fill="#fff" fill-opacity=".3"/><g font-family="Georgia,'Playfair Display',serif" text-anchor="middle" fill="${F}"><text x="85" y="86" font-size="20">✦</text><text x="85" y="130" font-size="12.5" letter-spacing="3.5">SCENTMATCH</text><path d="M45 148 H125" stroke="${F}" stroke-opacity=".8"/>${L.map((x,n)=>`<text x="85" y="${190+n*30}" font-size="${x.length>8?19:23}" letter-spacing="2">${x}</text>`).join('')}<text x="85" y="300" font-size="8.5" letter-spacing="3.5" fill-opacity=".85">EAU DE PARFUM</text></g></g></g>`; }
- // bottle
- s+=`<g transform="rotate(-7 400 520)">
-<path d="M300 330 Q300 292 340 288 L460 288 Q500 292 500 330 L522 690 Q524 744 470 750 L330 750 Q276 744 278 690Z" fill="#fff" fill-opacity=".16" stroke="#fff" stroke-opacity=".7" stroke-width="3"/>
-<path d="M314 352 L486 352 L508 690 Q509 724 468 728 L332 728 Q291 724 292 690Z" fill="url(#liq)"/><path d="M314 352 L486 352 L508 690 Q509 724 468 728 L332 728 Q291 724 292 690Z" fill="url(#liqv)"/>
-<path d="M280 702 Q282 746 332 752 L468 752 Q518 746 520 702 L508 692 Q509 724 468 728 L332 728 Q291 724 292 692Z" fill="#fff" fill-opacity=".6"/>
-<path d="M322 340 Q310 520 318 690" stroke="#fff" stroke-opacity=".38" stroke-width="14" fill="none" stroke-linecap="round" filter="url(#bl2)"/>
-<path d="M488 350 Q498 520 494 690" stroke="#fff" stroke-opacity=".55" stroke-width="5" fill="none" stroke-linecap="round"/>
-<ellipse cx="348" cy="314" rx="34" ry="8" fill="#fff" fill-opacity=".7" transform="rotate(-8 348 314)"/>
-<path d="M300 330 Q300 292 340 288 L460 288 Q500 292 500 330 L522 690 Q524 744 470 750 L330 750 Q276 744 278 690Z" fill="url(#glass)" fill-opacity=".8"/>
-<g font-family="Georgia,'Playfair Display',serif" text-anchor="middle"><text x="400" y="458" font-size="13" letter-spacing="6" fill="#9a7433" fill-opacity=".9">SCENTMATCH</text>
-${(()=>{const w=t.sub.split(' '),L=w.length>1?[w[0],w.slice(1).join(' ')]:[t.sub],fs=Math.max(...L.map(x=>x.length))>8?26:(L.length>1?30:38),y0=L.length>1?492:510;let o='';L.forEach((x,n)=>{const y=y0+n*(fs+8);o+=`<text x="401.5" y="${y+1.5}" font-size="${fs}" letter-spacing="2" fill="#fff" fill-opacity=".55">${x}</text><text x="400" y="${y}" font-size="${fs}" letter-spacing="2" fill="#a77f3c">${x}</text>`});const yl=y0+(L.length-1)*(fs+8)+22;return o+`<path d="M350 ${yl} H450" stroke="#a77f3c" stroke-width="1.5"/><text x="400" y="${yl+24}" font-size="10" letter-spacing="4" fill="#9a7433" fill-opacity=".85">EAU DE PARFUM</text>`})()}
-</g>
-<rect x="372" y="258" width="56" height="30" fill="url(#gold)"/><rect x="352" y="212" width="96" height="52" rx="7" fill="url(#gold)"/><path d="M352 226 H448 M352 250 H448" stroke="#fff" stroke-opacity=".45" stroke-width="2"/>
-<rect x="378" y="160" width="44" height="56" fill="url(#gold)" fill-opacity=".55"/>
-<polygon points="305,125 348,92 452,92 495,125 503,178 470,214 330,214 297,178" fill="url(#cap)" stroke="#fff" stroke-opacity=".85" stroke-width="3"/>
-<g stroke="#fff" stroke-opacity=".7" stroke-width="2" fill="none"><path d="M348 92 L378 214 M452 92 L422 214 M305 125 L400 150 L495 125 M297 178 L400 150 L503 178 M400 150 V214"/></g>
-<polygon points="305,125 348,92 400,92 378,150" fill="#fff" fill-opacity=".5"/><polygon points="452,92 495,125 470,170 430,120" fill="#bcd0e4" fill-opacity=".25"/>
-</g>`;
- // front props
- s+=`<rect x="0" y="840" width="800" height="70" fill="${k2}"/><g filter="url(#rough)"><path d="M-40 960 L-40 780 Q60 700 190 738 Q310 765 430 812 L500 960Z" fill="url(#bark)"/><path d="M300 960 L370 812 Q510 775 630 724 Q760 686 850 766 L850 960Z" fill="url(#bark)"/></g>
-<g fill="none" stroke="${k2}" stroke-opacity=".55" stroke-width="3" filter="url(#rough)"><path d="M30 840 Q150 790 280 820 M60 900 Q200 850 380 880 M430 860 Q580 810 760 830 M470 930 Q620 880 790 900"/></g>
-<g fill="none" stroke="#fff" stroke-opacity=".12" stroke-width="3"><path d="M20 790 Q120 740 230 766 M450 826 Q600 790 720 750"/></g>`;
- if(P==='berries'||P==='amber'||P==='wood'){s+=cube(150,760,52)+cube(655,745,58)+stone(345,800,26,10)+stone(505,806,22,-20)+stone(420,835,16,30)}
- if(P==='citrus')s+=slice(560,840,70)+stone(340,806,16,10);
- if(P==='petals')[[300,790,-30],[520,805,40],[640,770,10],[190,770,-60]].forEach(([x,y,r])=>s+=`<ellipse cx="${x}" cy="${y}" rx="26" ry="14" transform="rotate(${r} ${x} ${y})" fill="#f7c9d0" stroke="#e79aad"/>`);
- if(P==='leaves'){[[200,790,-20,90],[560,815,200,110]].forEach(([x,y,r,l])=>s+=leaf(x,y,r,l,'#6fa85a'));s+=stone(420,830,14,0).replace(/url\(#amb\)/,'#d8e0a0')}
- // floating flakes
- [[250,215,18,30],[560,520,26,-20],[200,590,22,10],[470,640,30,40],[610,200,12,0],[330,420,16,-40],[430,60,12,20]].forEach(([x,y,r,a])=>s+=`<ellipse cx="${x}" cy="${y}" rx="${r}" ry="${r*.6}" transform="rotate(${a} ${x} ${y})" fill="${A}" fill-opacity=".8" filter="url(#bl2)"/>`);
- s+=`<rect width="800" height="900" fill="url(#vig)"/></svg>`;
- return s;
-}
-function sceneURI(k){return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(scene(k))}
+document.querySelectorAll("img[data-scene]").forEach(img => {
+  const key = img.dataset.scene;
+  if (sceneImages[key]) img.src = sceneImages[key];
+});
 
-document.querySelectorAll("img[data-scene]").forEach(i=>i.src=sceneURI(i.dataset.scene));
-const perfumes={
- a:{name:'Aube Florale',color:'#b66a7b',tag:'Floral & délicat',notes:['Rose','Pivoine','Musc blanc'],description:'Une douceur lumineuse, comme un jardin au petit matin. Pour les personnalités délicates, romantiques et naturelles.',mood:'Doux · Lumineux · Romantique',image:sceneURI('a'),prices:{30:89,50:129,100:189}},
- n:{name:'Bois Nocturne',color:'#4a3a5e',tag:'Boisé & profond',notes:['Cèdre','Vétiver','Cuir'],description:'Une signature profonde et élégante, inspirée par le calme de la forêt et les soirées mystérieuses.',mood:'Élégant · Mystérieux · Intense',image:sceneURI('n'),prices:{30:89,50:129,100:189}},
- s:{name:'Agrumes Solaires',color:'#c58a38',tag:'Frais & énergique',notes:['Bergamote','Citron','Néroli'],description:'Un souffle pétillant et lumineux. Des notes fraîches qui évoquent l’été, la liberté et les journées spontanées.',mood:'Frais · Énergique · Optimiste',image:sceneURI('s'),prices:{30:89,50:129,100:189}},
- m:{name:'Ambre Velours',color:'#92533e',tag:'Ambré & gourmand',notes:['Ambre','Vanille','Tonka'],description:'Une fragrance enveloppante et réconfortante, comme une lumière chaude au cœur d’un moment précieux.',mood:'Chaleureux · Sensuel · Gourmand',image:sceneURI('m'),prices:{30:89,50:129,100:189}}
+const perfumes = {
+  a: {
+    name: 'Aube Florale',
+    color: '#b66a7b',
+    tag: 'Floral & délicat',
+    notes: ['Rose', 'Pivoine', 'Musc blanc'],
+    description: 'Une douceur lumineuse, comme un jardin au petit matin. Pour les personnalités délicates, romantiques et naturelles.',
+    mood: 'Doux · Lumineux · Romantique',
+    image: 'images/aube-florale.jpg',
+    prices: { 30: 89, 50: 129, 100: 189 }
+  },
+  n: {
+    name: 'Bois Nocturne',
+    color: '#4a3a5e',
+    tag: 'Boisé & profond',
+    notes: ['Cèdre', 'Vétiver', 'Cuir'],
+    description: 'Une signature profonde et élégante, inspirée par le calme de la forêt et les soirées mystérieuses.',
+    mood: 'Élégant · Mystérieux · Intense',
+    image: 'images/bois-nocturne.jpg',
+    prices: { 30: 89, 50: 129, 100: 189 }
+  },
+  s: {
+    name: 'Agrumes Solaires',
+    color: '#c58a38',
+    tag: 'Frais & énergique',
+    notes: ['Bergamote', 'Citron', 'Néroli'],
+    description: 'Un souffle pétillant et lumineux. Des notes fraîches qui évoquent l’été, la liberté et les journées spontanées.',
+    mood: 'Frais · Énergique · Optimiste',
+    image: 'images/agrumes-solaires.jpg',
+    prices: { 30: 89, 50: 129, 100: 189 }
+  },
+  m: {
+    name: 'Ambre Velours',
+    color: '#92533e',
+    tag: 'Ambré & gourmand',
+    notes: ['Ambre', 'Vanille', 'Tonka'],
+    description: 'Une fragrance enveloppante et réconfortante, comme une lumière chaude au cœur d’un moment précieux.',
+    mood: 'Chaleureux · Sensuel · Gourmand',
+    image: 'images/ambre-velours.jpg',
+    prices: { 30: 89, 50: 129, 100: 189 }
+  }
 };
-const questions=[
-{q:'Quelle ambiance vous attire naturellement ?',a:[['🌷','Un jardin au petit matin','a'],['🌲','Une forêt après la pluie','n'],['🍋','Une plage en plein soleil','s'],['🕯️','Un salon à la lumière des bougies','m']]},
-{q:'Votre style en quelques mots ?',a:[['🌸','Romantique et naturel','a'],['🖤','Sobre et mystérieux','n'],['☀️','Dynamique et solaire','s'],['🤎','Chaleureux et généreux','m']]},
-{q:'Quand aimez-vous porter un parfum ?',a:[['🌿','Au quotidien, tout en douceur','a'],['🌙','Le soir, pour marquer les esprits','n'],['🌞','En journée, pour l’énergie','s'],['🧣','Quand je veux me réconforter','m']]},
-{q:'Votre saison préférée ?',a:[['🌱','Le printemps','a'],['🍂','L’automne','n'],['🏖️','L’été','s'],['❄️','L’hiver','m']]},
-{q:'Votre week-end idéal ?',a:[['💐','Flâner dans un marché aux fleurs','a'],['🥾','Une randonnée au calme','n'],['🌊','Une journée de plage entre amis','s'],['🍲','Un dîner chaleureux à la maison','m']]},
-{q:'Quelle couleur vous ressemble ?',a:[['🌸','Rose poudré','a'],['🌌','Bleu nuit','n'],['🍊','Jaune soleil','s'],['🍯','Brun caramel','m']]},
-{q:'Quelle famille olfactive vous attire le moins ?',a:[['🍬','Les notes trop sucrées','n'],['🌺','Les notes trop fleuries','s'],['🪵','Les notes trop boisées','m'],['🍋','Les notes trop acidulées','a']]}
+
+const questions = [
+  {q:'Quelle ambiance vous attire naturellement ?',a:[['🌷','Un jardin au petit matin','a'],['🌲','Une forêt après la pluie','n'],['🍋','Une plage en plein soleil','s'],['🕯️','Un salon à la lumière des bougies','m']]},
+  {q:'Votre style en quelques mots ?',a:[['🌸','Romantique et naturel','a'],['🖤','Sobre et mystérieux','n'],['☀️','Dynamique et solaire','s'],['🤎','Chaleureux et généreux','m']]},
+  {q:'Quand aimez-vous porter un parfum ?',a:[['🌿','Au quotidien, tout en douceur','a'],['🌙','Le soir, pour marquer les esprits','n'],['🌞','En journée, pour l’énergie','s'],['🧣','Quand je veux me réconforter','m']]},
+  {q:'Votre saison préférée ?',a:[['🌱','Le printemps','a'],['🍂','L’automne','n'],['🏖️','L’été','s'],['❄️','L’hiver','m']]},
+  {q:'Votre week-end idéal ?',a:[['💐','Flâner dans un marché aux fleurs','a'],['🥾','Une randonnée au calme','n'],['🌊','Une journée de plage entre amis','s'],['🍲','Un dîner chaleureux à la maison','m']]},
+  {q:'Quelle couleur vous ressemble ?',a:[['🌸','Rose poudré','a'],['🌌','Bleu nuit','n'],['🍊','Jaune soleil','s'],['🍯','Brun caramel','m']]},
+  {q:'Quelle famille olfactive vous attire le moins ?',a:[['🍬','Les notes trop sucrées','n'],['🌺','Les notes trop fleuries','s'],['🪵','Les notes trop boisées','m'],['🍋','Les notes trop acidulées','a']]}
 ];
-let quizIndex=0,quizAnswers=[],lastResult='a',selectedPerfume='a',selectedSize=50,orderQuantity=1;
-function renderProducts(){document.getElementById('productGrid').innerHTML=Object.entries(perfumes).map(([k,p])=>`<article class="product-card reveal"><div class="product-image"><img src="${p.image}" alt="Illustration du parfum ${p.name}" onerror="this.onerror=null;this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 500%22%3E%3Crect width=%22400%22 height=%22500%22 fill=%22%2326152f%22/%3E%3Ctext x=%22200%22 y=%22250%22 fill=%22white%22 text-anchor=%22middle%22 font-size=%2224%22%3ESCENTMATCH%3C/text%3E%3C/svg%3E'"><span class="product-tag">${p.tag}</span></div><div class="product-body"><h3>${p.name}</h3><p class="notes">${p.notes.join(' · ')}</p><div class="product-price"><span>Dès ${p.prices[30]} DT</span><button class="btn btn-small" onclick="openOrder('${k}')">Choisir ↗</button></div></div></article>`).join('');observeReveals();}
-function openQuiz(){quizIndex=0;quizAnswers=[];document.getElementById('quizModal').classList.add('open');document.body.classList.add('menu-open');renderQuiz();}
-function closeQuiz(){document.getElementById('quizModal').classList.remove('open');document.body.classList.remove('menu-open');}
-function renderQuiz(){const box=document.getElementById('quizContent');if(quizIndex>=questions.length){renderResult();return}const q=questions[quizIndex];box.innerHTML=`<div class="eyebrow">Votre découverte olfactive</div><div class="quiz-top"><span>Question ${quizIndex+1} / ${questions.length}</span><span>${Math.round(quizIndex/questions.length*100)}%</span></div><div class="progress"><span style="width:${quizIndex/questions.length*100}%"></span></div><h2>${q.q}</h2><div class="answers">${q.a.map(a=>`<button class="answer" onclick="answerQuiz('${a[2]}')"><span class="emoji">${a[0]}</span><span><b>${a[1]}</b></span></button>`).join('')}</div><div class="quiz-controls">${quizIndex?'<button class="btn btn-outline btn-small" onclick="previousQuiz()">← Précédent</button>':'<span></span>'}<button class="btn btn-small btn-outline" onclick="closeQuiz()">Quitter</button></div>`}
-function answerQuiz(k){quizAnswers[quizIndex]=k;quizIndex++;renderQuiz()}function previousQuiz(){quizIndex=Math.max(0,quizIndex-1);renderQuiz()}
-function renderResult(){let score={a:0,n:0,s:0,m:0};quizAnswers.forEach(k=>score[k]=(score[k]||0)+1);let max=Math.max(...Object.values(score));let winners=Object.keys(score).filter(k=>score[k]===max);let key=winners.includes(quizAnswers[0])?quizAnswers[0]:winners[0];lastResult=key;selectedPerfume=key;let p=perfumes[key];document.getElementById('quizContent').innerHTML=`<div class="result"><img class="result-img" src="${sceneURI(key)}" alt="Flacon ${p.name}"><span class="result-badge">Votre signature olfactive</span><h2>${p.name}</h2><p>${p.description}</p><div class="result-notes">${p.notes.map(n=>`<span>${n}</span>`).join('')}</div><div class="result-meta"><div><b>Votre univers</b>${p.mood}</div><div><b>Correspondance</b>${max} / 7 réponses</div></div><div class="result-actions"><button class="btn" onclick="closeQuiz();openOrder('${key}')">Choisir ce parfum ↗</button><button class="btn btn-outline" onclick="quizIndex=0;quizAnswers=[];renderQuiz()">Refaire le quiz</button></div></div>`}
-function openOrder(key){selectedPerfume=key||lastResult;selectedSize=50;orderQuantity=1;document.getElementById('orderModal').classList.add('open');document.body.classList.add('menu-open');renderOrder()}
-function closeOrder(){document.getElementById('orderModal').classList.remove('open');document.body.classList.remove('menu-open')}
-function renderOrder(){let p=perfumes[selectedPerfume];document.getElementById('orderContent').innerHTML=`<div class="eyebrow">Commande de démonstration</div><h2>Votre fragrance, à vous.</h2><form class="order-form" id="orderForm"><div><label for="orderPerfume">Votre parfum</label><select id="orderPerfume" onchange="changePerfume(this.value)">${Object.entries(perfumes).map(([k,x])=>`<option value="${k}" ${k===selectedPerfume?'selected':''}>${x.name}</option>`).join('')}</select></div><div><label>Format</label><div class="sizes">${[30,50,100].map(s=>`<label><input type="radio" name="size" value="${s}" ${s===selectedSize?'checked':''} onchange="selectedSize=${s};updateOrderSummary()"> ${s} ml<br><b>${p.prices[s]} DT</b></label>`).join('')}</div></div><div class="two"><div><label for="quantity">Quantité</label><select id="quantity" onchange="orderQuantity=+this.value;updateOrderSummary()"><option value="1" ${orderQuantity===1?'selected':''}>1</option><option value="2" ${orderQuantity===2?'selected':''}>2</option><option value="3" ${orderQuantity===3?'selected':''}>3</option></select></div><div><label for="engrave">Prénom à graver</label><input id="engrave" maxlength="14" placeholder="Votre prénom" oninput="document.getElementById('engravedName').textContent=this.value.trim()||'Votre prénom'"></div></div><div class="two"><div><label for="customer">Nom complet</label><input id="customer" required autocomplete="name" placeholder="Nom et prénom"></div><div><label for="phone">Téléphone</label><input id="phone" type="tel" required autocomplete="tel" placeholder="XX XXX XXX"></div></div><div class="two"><div><label for="city">Ville</label><input id="city" required placeholder="Votre ville"></div><div><label for="address">Adresse</label><input id="address" required placeholder="Adresse de livraison"></div></div><div class="order-summary" id="orderSummary"></div><button class="btn" type="submit">Confirmer la commande (démo)</button><p class="muted" style="font-size:.82rem">Simulation uniquement : aucune commande n'est envoyée ou enregistrée.</p></form>`;updateOrderSummary();document.getElementById('orderForm').onsubmit=submitOrder;}
-function changePerfume(v){const ids=['customer','phone','city','address','engrave'];const saved={};ids.forEach(i=>{const e=document.getElementById(i);saved[i]=e?e.value:''});selectedPerfume=v;renderOrder();ids.forEach(i=>{document.getElementById(i).value=saved[i]})}
-function updateOrderSummary(){let p=perfumes[selectedPerfume],subtotal=p.prices[selectedSize]*orderQuantity,shipping=subtotal>=150?0:7,total=subtotal+shipping;document.getElementById('orderSummary').innerHTML=`<div class="summary-line"><span>${p.name} · ${selectedSize} ml × ${orderQuantity}</span><b>${subtotal} DT</b></div><div class="summary-line"><span>Livraison (estimation)</span><b>${shipping?shipping+' DT':'Offerte'}</b></div><div class="summary-line total"><span>Total estimé</span><span>${total} DT</span></div>`}
-function escapeHTML(value){return String(value).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));}
-function submitOrder(e){e.preventDefault();const name=document.getElementById('customer').value.trim();const firstName=escapeHTML(name.split(/\s+/)[0]||'');const city=escapeHTML(document.getElementById('city').value.trim());const engraving=document.getElementById('engrave').value.trim()||'Votre prénom';const p=perfumes[selectedPerfume];const subtotal=p.prices[selectedSize]*orderQuantity;const total=subtotal+(subtotal>=150?0:7);document.getElementById('orderContent').innerHTML=`<div class="success"><div class="check">✓</div><span class="eyebrow">Simulation terminée</span><h2>Merci ${firstName} !</h2><p>Votre commande de démonstration pour <b>${p.name}</b> (${selectedSize} ml × ${orderQuantity}) est prête à être présentée. Total estimé : <b>${total} DT</b>. Ville : ${city}.</p><p>Ce site ne transmet aucune commande. Une vraie boutique nécessiterait un serveur et une base de données.</p><button class="btn btn-outline" onclick="closeOrder()">Retour au site</button></div>`;document.getElementById('engravedName').textContent=engraving;}
-document.getElementById('newsletterForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('newsletterMsg').textContent='Merci ! Inscription simulée — aucun e-mail n’a été envoyé.';e.target.reset()});
-document.getElementById('namePreview').addEventListener('input',e=>document.getElementById('engravedName').textContent=e.target.value.trim()||'Votre prénom');
-document.getElementById('hamb').addEventListener('click',()=>{let n=document.getElementById('navlinks');n.classList.toggle('open');document.getElementById('hamb').setAttribute('aria-expanded',n.classList.contains('open'))});document.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>{document.getElementById('navlinks').classList.remove('open');document.getElementById('hamb').setAttribute('aria-expanded','false')}));
-[document.getElementById('quizModal'),document.getElementById('orderModal')].forEach(m=>m.addEventListener('click',e=>{if(e.target===m){m.classList.remove('open');document.body.classList.remove('menu-open')}}));document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeQuiz();closeOrder()}});
-function observeReveals(){let els=document.querySelectorAll('.reveal:not(.visible)');if(!('IntersectionObserver'in window)){els.forEach(el=>el.classList.add('visible'));return}let io=new IntersectionObserver(entries=>entries.forEach(en=>{if(en.isIntersecting){en.target.classList.add('visible');io.unobserve(en.target)}}),{threshold:.12});els.forEach(el=>io.observe(el))}
-renderProducts();observeReveals();
+
+let quizIndex = 0, quizAnswers = [], lastResult = 'a', selectedPerfume = 'a', selectedSize = 50, orderQuantity = 1;
+
+function renderProducts() {
+  document.getElementById('productGrid').innerHTML = Object.entries(perfumes).map(([k, p]) => `
+    <article class="product-card reveal">
+      <div class="product-image">
+        <img src="${p.image}" alt="Parfum ${p.name}" onerror="this.onerror=null;this.src='images/hero.jpg'">
+        <span class="product-tag">${p.tag}</span>
+      </div>
+      <div class="product-body">
+        <h3>${p.name}</h3>
+        <p class="notes">${p.notes.join(' · ')}</p>
+        <div class="product-price">
+          <span>Dès ${p.prices[30]} DT</span>
+          <button class="btn btn-small" onclick="openOrder('${k}')">Choisir ↗</button>
+        </div>
+      </div>
+    </article>
+  `).join('');
+  observeReveals();
+}
+
+function openQuiz() {
+  quizIndex = 0; quizAnswers = [];
+  document.getElementById('quizModal').classList.add('open');
+  document.body.classList.add('menu-open');
+  renderQuiz();
+}
+function closeQuiz() {
+  document.getElementById('quizModal').classList.remove('open');
+  document.body.classList.remove('menu-open');
+}
+function renderQuiz() {
+  const box = document.getElementById('quizContent');
+  if (quizIndex >= questions.length) { renderResult(); return; }
+  const q = questions[quizIndex];
+  box.innerHTML = `<div class="eyebrow">Votre découverte olfactive</div><div class="quiz-top"><span>Question ${quizIndex + 1} / ${questions.length}</span><span>${Math.round(quizIndex / questions.length * 100)}%</span></div><div class="progress"><span style="width:${quizIndex / questions.length * 100}%"></span></div><h2>${q.q}</h2><div class="answers">${q.a.map(a => `<button class="answer" onclick="answerQuiz('${a[2]}')"><span class="emoji">${a[0]}</span><span><b>${a[1]}</b></span></button>`).join('')}</div><div class="quiz-controls">${quizIndex ? '<button class="btn btn-outline btn-small" onclick="previousQuiz()">← Précédent</button>' : '<span></span>'}<button class="btn btn-small btn-outline" onclick="closeQuiz()">Quitter</button></div>`;
+}
+function answerQuiz(k) { quizAnswers[quizIndex] = k; quizIndex++; renderQuiz(); }
+function previousQuiz() { quizIndex = Math.max(0, quizIndex - 1); renderQuiz(); }
+
+function renderResult() {
+  let score = { a: 0, n: 0, s: 0, m: 0 };
+  quizAnswers.forEach(k => score[k] = (score[k] || 0) + 1);
+  let max = Math.max(...Object.values(score));
+  let winners = Object.keys(score).filter(k => score[k] === max);
+  let key = winners.includes(quizAnswers[0]) ? quizAnswers[0] : winners[0];
+  lastResult = key; selectedPerfume = key;
+  let p = perfumes[key];
+  document.getElementById('quizContent').innerHTML = `<div class="result"><img class="result-img" src="${p.image}" alt="Flacon ${p.name}"><span class="result-badge">Votre signature olfactive</span><h2>${p.name}</h2><p>${p.description}</p><div class="result-notes">${p.notes.map(n => `<span>${n}</span>`).join('')}</div><div class="result-meta"><div><b>Votre univers</b>${p.mood}</div><div><b>Correspondance</b>${max} / 7 réponses</div></div><div class="result-actions"><button class="btn" onclick="closeQuiz();openOrder('${key}')">Choisir ce parfum ↗</button><button class="btn btn-outline" onclick="quizIndex=0;quizAnswers=[];renderQuiz()">Refaire le quiz</button></div></div>`;
+}
+
+function openOrder(key) {
+  selectedPerfume = key || lastResult; selectedSize = 50; orderQuantity = 1;
+  document.getElementById('orderModal').classList.add('open');
+  document.body.classList.add('menu-open');
+  renderOrder();
+}
+function closeOrder() {
+  document.getElementById('orderModal').classList.remove('open');
+  document.body.classList.remove('menu-open');
+}
+function renderOrder() {
+  let p = perfumes[selectedPerfume];
+  document.getElementById('orderContent').innerHTML = `<div class="eyebrow">Commande de démonstration</div><h2>Votre fragrance, à vous.</h2><form class="order-form" id="orderForm"><div><label for="orderPerfume">Votre parfum</label><select id="orderPerfume" onchange="changePerfume(this.value)">${Object.entries(perfumes).map(([k, x]) => `<option value="${k}" ${k === selectedPerfume ? 'selected' : ''}>${x.name}</option>`).join('')}</select></div><div><label>Format</label><div class="sizes">${[30, 50, 100].map(s => `<label><input type="radio" name="size" value="${s}" ${s === selectedSize ? 'checked' : ''} onchange="selectedSize=${s};updateOrderSummary()"> ${s} ml<br><b>${p.prices[s]} DT</b></label>`).join('')}</div></div><div class="two"><div><label for="quantity">Quantité</label><select id="quantity" onchange="orderQuantity=+this.value;updateOrderSummary()"><option value="1" ${orderQuantity === 1 ? 'selected' : ''}>1</option><option value="2" ${orderQuantity === 2 ? 'selected' : ''}>2</option><option value="3" ${orderQuantity === 3 ? 'selected' : ''}>3</option></select></div><div><label for="engrave">Prénom à graver</label><input id="engrave" maxlength="14" placeholder="Votre prénom" oninput="document.getElementById('engravedName').textContent=this.value.trim()||'Votre prénom'"></div></div><div class="two"><div><label for="customer">Nom complet</label><input id="customer" required autocomplete="name" placeholder="Nom et prénom"></div><div><label for="phone">Téléphone</label><input id="phone" type="tel" required autocomplete="tel" placeholder="XX XXX XXX"></div></div><div class="two"><div><label for="city">Ville</label><input id="city" required placeholder="Votre ville"></div><div><label for="address">Adresse</label><input id="address" required placeholder="Adresse de livraison"></div></div><div class="order-summary" id="orderSummary"></div><button class="btn" type="submit">Confirmer la commande (démo)</button><p class="muted" style="font-size:.82rem">Simulation uniquement : aucune commande n'est envoyée ou enregistrée.</p></form>`;
+  updateOrderSummary();
+  document.getElementById('orderForm').onsubmit = submitOrder;
+}
+function changePerfume(v) {
+  const ids = ['customer', 'phone', 'city', 'address', 'engrave'];
+  const saved = {};
+  ids.forEach(i => { const e = document.getElementById(i); saved[i] = e ? e.value : ''; });
+  selectedPerfume = v; renderOrder();
+  ids.forEach(i => { document.getElementById(i).value = saved[i]; });
+}
+function updateOrderSummary() {
+  let p = perfumes[selectedPerfume], subtotal = p.prices[selectedSize] * orderQuantity, shipping = subtotal >= 150 ? 0 : 7, total = subtotal + shipping;
+  document.getElementById('orderSummary').innerHTML = `<div class="summary-line"><span>${p.name} · ${selectedSize} ml × ${orderQuantity}</span><b>${subtotal} DT</b></div><div class="summary-line"><span>Livraison (estimation)</span><b>${shipping ? shipping + ' DT' : 'Offerte'}</b></div><div class="summary-line total"><span>Total estimé</span><span>${total} DT</span></div>`;
+}
+function escapeHTML(value) { return String(value).replace(/[&<>"']/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch])); }
+function submitOrder(e) {
+  e.preventDefault();
+  const name = document.getElementById('customer').value.trim();
+  const firstName = escapeHTML(name.split(/\s+/)[0] || '');
+  const city = escapeHTML(document.getElementById('city').value.trim());
+  const engraving = document.getElementById('engrave').value.trim() || 'Votre prénom';
+  const p = perfumes[selectedPerfume];
+  const subtotal = p.prices[selectedSize] * orderQuantity;
+  const total = subtotal + (subtotal >= 150 ? 0 : 7);
+  document.getElementById('orderContent').innerHTML = `<div class="success"><div class="check">✓</div><span class="eyebrow">Simulation terminée</span><h2>Merci ${firstName} !</h2><p>Votre commande de démonstration pour <b>${p.name}</b> (${selectedSize} ml × ${orderQuantity}) est prête à être présentée. Total estimé : <b>${total} DT</b>. Ville : ${city}.</p><p>Ce site ne transmet aucune commande. Une vraie boutique nécessiterait un serveur et une base de données.</p><button class="btn btn-outline" onclick="closeOrder()">Retour au site</button></div>`;
+  document.getElementById('engravedName').textContent = engraving;
+}
+document.getElementById('newsletterForm').addEventListener('submit', e => { e.preventDefault(); document.getElementById('newsletterMsg').textContent = 'Merci ! Inscription simulée — aucun e-mail n’a été envoyé.'; e.target.reset(); });
+document.getElementById('namePreview').addEventListener('input', e => document.getElementById('engravedName').textContent = e.target.value.trim() || 'Votre prénom');
+document.getElementById('hamb').addEventListener('click', () => { let n = document.getElementById('navlinks'); n.classList.toggle('open'); document.getElementById('hamb').setAttribute('aria-expanded', n.classList.contains('open')); });
+document.querySelectorAll('#navlinks a').forEach(a => a.addEventListener('click', () => { document.getElementById('navlinks').classList.remove('open'); document.getElementById('hamb').setAttribute('aria-expanded', 'false'); }));
+[document.getElementById('quizModal'), document.getElementById('orderModal')].forEach(m => m.addEventListener('click', e => { if (e.target === m) { m.classList.remove('open'); document.body.classList.remove('menu-open'); } }));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeQuiz(); closeOrder(); } });
+function observeReveals() { let els = document.querySelectorAll('.reveal:not(.visible)'); if (!('IntersectionObserver' in window)) { els.forEach(el => el.classList.add('visible')); return; } let io = new IntersectionObserver(entries => entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); } }), { threshold: .12 }); els.forEach(el => io.observe(el)); }
+renderProducts();
+observeReveals();
 </script>
 </body>
 </html>
